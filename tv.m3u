@@ -507,43 +507,43 @@ http://120.87.19.109:80/PLTV/88888973/224/3221226110/100001000000000600000000009
 http://120.87.19.109:80/PLTV/88888973/224/3221226105/10000100000000060000000000916304_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xfUdZT7MmQJyS8ep7CqA4WgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
 
 #EXTINF:-1 tvg-id="跑男" tvg-name="跑男1-4季" group-title="综艺轮播",跑男1-4季
-http://192.168.5.6:35455/huya/29465875
+https://huyaa.pages.dev/huya/29465875
 
 #EXTINF:-1 tvg-id="五哈" tvg-name="五哈" group-title="综艺轮播",五哈
-http://192.168.5.6:35455/huya/30080247
+https://huyaa.pages.dev/huya/30080247
 
 #EXTINF:-1 tvg-id="跑男" tvg-name="跑男" group-title="综艺轮播",跑男
-http://192.168.5.6:35455/huya/29465870
+https://huyaa.pages.dev/huya/29465870
 
 #EXTINF:-1 tvg-id="韩国跑男" tvg-name="韩国跑男" group-title="综艺轮播",韩国跑男
-http://192.168.5.6:35455/huya/11336725
+https://huyaa.pages.dev/huya/11336725
 
 #EXTINF:-1 tvg-id="极限挑战" tvg-name="极限挑战" group-title="综艺轮播",极限挑战
-http://192.168.5.6:35455/huya/29982632
+https://huyaa.pages.dev/huya/29982632
 
 #EXTINF:-1 tvg-id="现在就出发" tvg-name="现在就出发" group-title="综艺轮播",现在就出发
-http://192.168.5.6:35455/huya/21059551
+https://huyaa.pages.dev/huya/21059551
 
 #EXTINF:-1 tvg-id="脱口秀" tvg-name="脱口秀" group-title="综艺轮播",脱口秀
-http://192.168.5.6:35455/huya/11352875
+https://huyaa.pages.dev/huya/11352875
 
 #EXTINF:-1 tvg-id="朋友请吃饭" tvg-name="朋友请吃饭" group-title="综艺轮播",朋友请吃饭
-http://192.168.5.6:35455/huya/11352918
+https://huyaa.pages.dev/huya/11352918
 
 #EXTINF:-1 tvg-id="中国好声音" tvg-name="中国好声音" group-title="综艺轮播",中国好声音
-http://192.168.5.6:35455/huya/23746691
+https://huyaa.pages.dev/huya/23746691
 
 #EXTINF:-1 tvg-id="王牌" tvg-name="王牌" group-title="综艺轮播",王牌
-http://192.168.5.6:35455/huya/29982625
+https://huyaa.pages.dev/huya/29982625
 
 #EXTINF:-1 tvg-id="天赐的声音" tvg-name="天赐的声音" group-title="综艺轮播",天赐的声音
-http://192.168.5.6:35455/huya/30080249
+https://huyaa.pages.dev/huya/30080249
 
 #EXTINF:-1 tvg-id="毛雪汪" tvg-name="毛雪汪" group-title="综艺轮播",毛雪汪
-http://192.168.5.6:35455/huya/21059580
+https://huyaa.pages.dev/huya/21059580
 
 #EXTINF:-1 tvg-id="仙逆" tvg-name="仙逆" group-title="动漫合集",仙逆
-http://192.168.5.6:35455/huya/21059565
+https://huyaa.pages.dev/huya/21059565
 
 #EXTINF:-1 tvg-id="周杰伦" tvg-name="周杰伦" group-title="歌手合集",周杰伦
 https://txmov2.a.kwimgs.com/upic/2023/06/18/23/BMjAyMzA2MTgyMzE1MjBfMzQ4MzI0MjA1OF8xMDU4Nzc4MzAzNjZfMF8z_b_B386baa1bb2c0c48626a830ff69393771.mp4
@@ -555,7 +555,7 @@ https://txmov2.a.kwimgs.com/upic/2023/07/30/19/BMjAyMzA3MzAxOTEyNDhfODI4NTk1NTQ0
 https://txmov2.a.kwimgs.com/upic/2024/01/09/12/BMjAyNDAxMDkxMjA2MDdfMzQ4MzI0MjA1OF8xMjE2Nzg4Mjk4NTZfMF8z_b_Bc9f7d3b0c4b69136e61d8328a8538bd2.mp4?clientCacheKey=3xajh8b4u5j6uva_b.mp4
 
 #EXTINF:-1 tvg-id="徐良" tvg-name="徐良" group-title="歌手合集",徐良
-https://txmov2.a.kwimgs.com/upic/2024/05/08/20/BMjAyNDA1MDgyMDAyMjFfMTg1NzcxNTYxOF8xMzE5MDIyNTY0NzNfMl8z_b_B62cb1e50d6a0dea4efc3e6da93662aa4.mp4?tag=1-1754626109-std-1-9zwa2xbfok-40061606b10eb007&clientCacheKey=3xfdxxsd94byium_b.mp4&tt=b&di=739f67b1&bp=12681&ali_redirect_ex_hot=66666800&ali_redirect_ex_beacon=1
+https://txmov2.a.kwimgs.com/upic/2024/05/08/20/BMjAyMjA1MDgyMDAyMjFfMTg1NzcxNTYxOF8xMzE5MDIyNTY0NzNfMl8z_b_B62cb1e50d6a0dea4efc3e6da93662aa4.mp4?tag=1-1754626109-std-1-9zwa2xbfok-40061606b10eb007&clientCacheKey=3xfdxxsd94byium_b.mp4&tt=b&di=739f67b1&bp=12681&ali_redirect_ex_hot=66666800&ali_redirect_ex_beacon=1
 
 #EXTINF:-1 tvg-id="许嵩" tvg-name="许嵩" group-title="歌手合集",许嵩
 https://alimov2.a.kwimgs.com/upic/2020/09/14/21/BMjAyMDA5MTQyMTMzMDdfODI4NTk1NTQ0XzM2MDUzMTE1NjM5XzJfMw==_b_B789c6ea6a87d1b67019f19f16c9f71f7.mp4
@@ -585,88 +585,88 @@ https://txmov2.a.kwimgs.com/upic/2024/01/24/14/BMjAyNDAxMjQxNDQxMjZfODI4NTk1NTQ0
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300fg10000c73r123c77u5kmhu1kh0&ratio=720p&line=0
 
 #EXTINF:-1 tvg-id="老三国" tvg-name="老三国" group-title="电视剧合集",老三国
-http://192.168.5.6:35455/huya/11602081
+https://huyaa.pages.dev/huya/11602081
 
 #EXTINF:-1 tvg-id="新三国" tvg-name="新三国" group-title="电视剧合集",新三国
-http://192.168.5.6:35455/huya/11352944
+https://huyaa.pages.dev/huya/11352944
 
 #EXTINF:-1 tvg-id="新水浒" tvg-name="新水浒" group-title="电视剧合集",新水浒
-http://192.168.5.6:35455/huya/11342384
+https://huyaa.pages.dev/huya/11342384
 
 #EXTINF:-1 tvg-id="雍正王朝" tvg-name="雍正王朝" group-title="电视剧合集",雍正王朝
-http://192.168.5.6:35455/huya/11342439
+https://huyaa.pages.dev/huya/11342439
 
 #EXTINF:-1 tvg-id="爱情公寓" tvg-name="爱情公寓" group-title="电视剧合集",爱情公寓
-http://192.168.5.6:35455/huya/11336726
+https://huyaa.pages.dev/huya/11336726
 
 #EXTINF:-1 tvg-id="家有儿女" tvg-name="家有儿女" group-title="电视剧合集",家有儿女
-http://192.168.5.6:35455/huya/11352872
+https://huyaa.pages.dev/huya/11352872
 
 #EXTINF:-1 tvg-id="纪晓岚" tvg-name="纪晓岚" group-title="电视剧合集",纪晓岚
-http://192.168.5.6:35455/huya/11342396
+https://huyaa.pages.dev/huya/11342396
 
 #EXTINF:-1 tvg-id="武林外传" tvg-name="武林外传" group-title="电视剧合集",武林外传
-http://192.168.5.6:35455/huya/21059598
+https://huyaa.pages.dev/huya/21059598
 
 #EXTINF:-1 tvg-id="花千骨" tvg-name="花千骨" group-title="电视剧合集",花千骨
-http://192.168.5.6:35455/huya/26355839
+https://huyaa.pages.dev/huya/26355839
 
 #EXTINF:-1 tvg-id="名侦探柯南" tvg-name="名侦探柯南" group-title="动漫合集",名侦探柯南
-http://192.168.5.6:35455/huya/30080236
+https://huyaa.pages.dev/huya/30080236
 
 #EXTINF:-1 tvg-id="火影忍者" tvg-name="火影忍者" group-title="动漫合集",火影忍者
-http://192.168.5.6:35455/huya/29465866
+https://huyaa.pages.dev/huya/29465866
 
 #EXTINF:-1 tvg-id="海贼王" tvg-name="海贼王" group-title="动漫合集",海贼王
-http://192.168.5.6:35455/huya/29982634
+https://huyaa.pages.dev/huya/29982634
 
 #EXTINF:-1 tvg-id="精灵宝可梦" tvg-name="精灵宝可梦" group-title="动漫合集",精灵宝可梦
-http://192.168.5.6:35455/huya/23749096
+https://huyaa.pages.dev/huya/23749096
 
 #EXTINF:-1 tvg-id="神奇宝贝" tvg-name="神奇宝贝" group-title="动漫合集",神奇宝贝
-http://192.168.5.6:35455/huya/21241784
+https://huyaa.pages.dev/huya/21241784
 
 #EXTINF:-1 tvg-id="宫崎骏" tvg-name="宫崎骏" group-title="动漫合集",宫崎骏
-http://192.168.5.6:35455/huya/21059614
+https://huyaa.pages.dev/huya/21059614
 
 #EXTINF:-1 tvg-id="钢之炼金术师" tvg-name="钢之炼金术师" group-title="动漫合集",钢之炼金术师
-http://192.168.5.6:35455/huya/20985859
+https://huyaa.pages.dev/huya/20985859
 
 #EXTINF:-1 tvg-id="成龙历险记" tvg-name="成龙历险记" group-title="动漫合集",成龙历险记
-http://192.168.5.6:35455/huya/11352946
+https://huyaa.pages.dev/huya/11352946
 
 #EXTINF:-1 tvg-id="蜡笔小新" tvg-name="蜡笔小新" group-title="动漫合集",蜡笔小新
-http://192.168.5.6:35455/huya/11352970
+https://huyaa.pages.dev/huya/11352970
 
 #EXTINF:-1 tvg-id="樱桃小丸子" tvg-name="樱桃小丸子" group-title="动漫合集",樱桃小丸子
-http://192.168.5.6:35455/huya/11342394
+https://huyaa.pages.dev/huya/11342394
 
 #EXTINF:-1 tvg-id="猫和老鼠" tvg-name="猫和老鼠" group-title="动漫合集",猫和老鼠
-http://192.168.5.6:35455/huya/11352879
+https://huyaa.pages.dev/huya/11352879
 
 #EXTINF:-1 tvg-id="七龙珠" tvg-name="七龙珠" group-title="动漫合集",七龙珠
-http://192.168.5.6:35455/huya/11601966
+https://huyaa.pages.dev/huya/11601966
 
 #EXTINF:-1 tvg-id="哆啦A梦" tvg-name="哆啦A梦" group-title="动漫合集",哆啦A梦
-http://192.168.5.6:35455/huya/11601963
+https://huyaa.pages.dev/huya/11601963
 
 #EXTINF:-1 tvg-id="海绵宝宝" tvg-name="海绵宝宝" group-title="动漫合集",海绵宝宝
-http://192.168.5.6:35455/huya/11352919
+https://huyaa.pages.dev/huya/11352919
 
 #EXTINF:-1 tvg-id="一人之下" tvg-name="一人之下" group-title="动漫合集",一人之下
-http://192.168.5.6:35455/huya/11602065
+https://huyaa.pages.dev/huya/11602065
 
 #EXTINF:-1 tvg-id="网球王子" tvg-name="网球王子" group-title="动漫合集",网球王子
-http://192.168.5.6:35455/huya/11352882
+https://huyaa.pages.dev/huya/11352882
 
 #EXTINF:-1 tvg-id="尸兄" tvg-name="尸兄" group-title="动漫合集",尸兄
-http://192.168.5.6:35455/huya/26355846
+https://huyaa.pages.dev/huya/26355846
 
 #EXTINF:-1 tvg-id="龙族" tvg-name="龙族" group-title="动漫合集",龙族
-http://192.168.5.6:35455/huya/23865086
+https://huyaa.pages.dev/huya/23865086
 
 #EXTINF:-1 tvg-id="罗小黑战记" tvg-name="罗小黑战记" group-title="动漫合集",罗小黑战记
-http://192.168.5.6:35455/huya/24314159
+https://huyaa.pages.dev/huya/24314159
 
 #EXTINF:-1 tvg-id="足球小将" tvg-name="足球小将" group-title="动漫合集",足球小将
-http://192.168.5.6:35455/huya/25725150
+https://huyaa.pages.dev/huya/25725150
