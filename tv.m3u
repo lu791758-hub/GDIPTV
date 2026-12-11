@@ -513,7 +513,7 @@ https://huyazhibo.de5.net/?id=29465875
 https://huyazhibo.de5.net/?id=30080247
 
 #EXTINF:-1 tvg-id="跑男" tvg-name="跑男" group-title="综艺轮播",跑男
-https://huyazhibo.de5.net/?id=29465870
+http://192.168.5.6:35455/huya/29465870
 
 #EXTINF:-1 tvg-id="韩国跑男" tvg-name="韩国跑男" group-title="综艺轮播",韩国跑男
 https://huyazhibo.de5.net/?id=11336725
