@@ -513,7 +513,7 @@ https://huyaa.pages.dev/huya/29465875?type=hls
 https://huyaa.pages.dev/huya/30080247?type=hls
 
 #EXTINF:-1 tvg-id="跑男" tvg-name="跑男" group-title="综艺轮播",跑男
-https://huyaa.pages.dev/huya/29465870?type=hls
+http://192.168.5.6:35455/huya/29465870?media=hls&cdn=txcdn
 
 #EXTINF:-1 tvg-id="韩国跑男" tvg-name="韩国跑男" group-title="综艺轮播",韩国跑男
 https://huyaa.pages.dev/huya/11336725?type=hls
